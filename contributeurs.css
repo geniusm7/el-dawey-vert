@@ -1,0 +1,244 @@
+/* =========================
+   HERO
+========================= */
+
+.contrib-hero {
+    margin-top: 70px;
+    background: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/plantation.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 140px 20px;
+}
+
+.contrib-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 20px;
+    color: white;
+}
+
+.contrib-hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =========================
+   FORMULAIRE
+========================= */
+
+.form-section {
+    padding: 100px 0;
+    background: #f8faf8;
+}
+
+.form-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1b5e20;
+}
+
+form {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+    color: #333;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus,
+select:focus {
+    border-color: #2e7d32;
+    outline: none;
+}
+
+
+/* =========================
+   MONTANT
+========================= */
+
+.montant-box {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    background: #f1f8e9;
+    border-left: 5px solid #2e7d32;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.montant-box h3 {
+    color: #1b5e20;
+    margin-bottom: 10px;
+}
+
+#montantTotal {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+
+/* =========================
+   BOUTON
+========================= */
+
+.btn {
+    margin-top: 20px;
+    width: 100%;
+    background: #2e7d32;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #1b5e20;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   STATISTIQUES PUBLIQUES
+========================= */
+
+.public-stats {
+    background: #2e7d32;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.public-stats h2 {
+    color: white;
+    margin-bottom: 50px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.stat {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s;
+}
+
+.stat:hover {
+    transform: translateY(-5px);
+}
+
+.stat h3 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    font-size: 18px;
+}
+
+
+/* =========================
+   MESSAGE FINAL
+========================= */
+
+.message-section {
+    padding: 100px 0;
+    background: #f8faf8;
+}
+
+.message-box {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.message-box h2 {
+    color: #1b5e20;
+    margin-bottom: 20px;
+}
+
+.message-box p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+form,
+.stat,
+.message-box {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .contrib-hero {
+        padding: 100px 20px;
+    }
+    .form-section {
+        padding: 70px 20px;
+    }
+    form {
+        padding: 25px;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .message-box {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contrib-hero h1 {
+        font-size: 2rem;
+    }
+    .contrib-hero p {
+        font-size: 1rem;
+    }
+    .stat h3 {
+        font-size: 2rem;
+    }
+}

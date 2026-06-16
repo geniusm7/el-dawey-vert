@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galerie - El Dawey Vert</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/galerie.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            🌳 El Dawey Vert
+        </div>
+
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projet.html">Projet</a></li>
+            <li><a href="contributeurs.html">Contributeurs</a></li>
+            <li><a href="carte.html">Carte</a></li>
+            <li><a href="statistiques.html">Statistiques</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="galerie-hero">
+
+        <div class="container">
+
+            <h1>📷 Galerie du projet</h1>
+
+            <p>
+                Découvrez les images et vidéos des activités de plantation à El Dawey.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FILTRES -->
+
+    <section class="filtres">
+
+        <div class="container">
+
+            <div class="filtres-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    Tout
+                </button>
+
+                <button class="filter-btn" data-filter="photo">
+                    Photos
+                </button>
+
+                <button class="filter-btn" data-filter="video">
+                    Vidéos
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIE DYNAMIQUE -->
+
+    <section class="gallery-section">
+
+        <div class="container">
+
+            <div id="galleryGrid" class="gallery-grid">
+
+                <!-- JS -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LIGHTBOX -->
+
+    <div id="lightbox">
+
+        <span id="closeLightbox">
+            &times;
+        </span>
+
+        <img id="lightboxImage" src="" alt="">
+
+    </div>
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <h2>
+                🌱 Chaque plantation compte
+            </h2>
+
+            <p>
+                Rejoignez le projet et contribuez au verdissement d'El Dawey.
+            </p>
+
+            <a href="contributeurs.html" class="btn">
+                Participer
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>
+                🌳 El Dawey Vert
+            </h3>
+
+            <p>
+                Ensemble verdissons notre village.
+            </p>
+
+            <p>
+                © 2026 Tous droits réservés
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/galerie.js"></script>
+
+</body>
+
+</html>

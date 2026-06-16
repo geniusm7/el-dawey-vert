@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contributeurs - El Dawey Vert</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/contributeurs.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            🌳 El Dawey Vert
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projet.html">Projet</a></li>
+            <li><a href="contributeurs.html">Contributeurs</a></li>
+            <li><a href="carte.html">Carte</a></li>
+            <li><a href="statistiques.html">Statistiques</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="contrib-hero">
+
+        <div class="container">
+
+            <h1>👥 Contribuer au Projet</h1>
+
+            <p>
+                Ensemble, participons à la restauration de l'environnement et au développement durable d'El Dawey.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FORMULAIRE -->
+
+    <section class="form-section">
+
+        <div class="container">
+
+            <h2>🌱 Formulaire de participation</h2>
+
+            <form id="contribForm">
+
+                <label>Nom complet</label>
+
+                <input type="text" name="nom" placeholder="Votre nom complet" required>
+
+                <label>Téléphone</label>
+
+                <input type="text" name="telephone" placeholder="+227 ..." required>
+
+                <label>Pays ou ville</label>
+
+                <input type="text" name="localisation" placeholder="Ex : Niamey, Zinder, Moscou..." required>
+
+                <label>Espèce souhaitée</label>
+
+                <select name="espece">
+
+                    <option>Manguier</option>
+                    <option>Citronnier</option>
+                    <option>Oranger</option>
+                    <option>Dattier</option>
+                    <option>Neem</option>
+                    <option>Baobab</option>
+                    <option>Acacia Senegal</option>
+
+                </select>
+
+                <label>Nombre de plants</label>
+
+                <input type="number" name="plants" id="plants" min="1" placeholder="Ex : 5" required>
+
+                <div class="montant-box">
+
+                    <h3>Montant estimé</h3>
+
+                    <p id="montantTotal">
+                        0 FCFA
+                    </p>
+
+                </div>
+
+                <label>Type de contribution</label>
+
+                <select name="type">
+
+                    <option value="plantation">
+                        Plantation d'arbres
+                    </option>
+
+                    <option value="don">
+                        Don financier
+                    </option>
+
+                    <option value="soutien">
+                        Soutien logistique
+                    </option>
+
+                </select>
+
+                <button type="submit" class="btn">
+                    Valider ma contribution
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- STATISTIQUES PUBLIQUES -->
+
+    <section class="public-stats">
+
+        <div class="container">
+
+            <h2>📊 État actuel du projet</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat">
+
+                    <h3 id="totalContrib">
+                        0
+                    </h3>
+
+                    <p>
+                        Contributeurs
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 id="totalPlants">
+                        0
+                    </h3>
+
+                    <p>
+                        Plants financés
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 id="plantsRestants">
+                        600
+                    </h3>
+
+                    <p>
+                        Plants restants
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 id="montantCollecte">
+                        0
+                    </h3>
+
+                    <p>
+                        FCFA collectés
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MESSAGE -->
+
+    <section class="message-section">
+
+        <div class="container">
+
+            <div class="message-box">
+
+                <h2>🌳 Chaque arbre compte</h2>
+
+                <p>
+
+                    Votre contribution participe directement à la lutte contre la désertification et à la création d'un avenir plus vert pour les générations futures.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>
+                🌳 El Dawey Vert
+            </h3>
+
+            <p>
+                Projet communautaire de reboisement.
+            </p>
+
+            <p>
+                Région de Zinder - Niger
+            </p>
+
+            <p>
+                © 2026 Tous droits réservés
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/contributeurs.js"></script>
+
+</body>
+
+</html>

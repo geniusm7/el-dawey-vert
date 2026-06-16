@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Statistiques - El Dawey Vert</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/statistiques.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">🌳 El Dawey Vert</div>
+
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projet.html">Projet</a></li>
+            <li><a href="contributeurs.html">Contributeurs</a></li>
+            <li><a href="carte.html">Carte</a></li>
+            <li><a href="statistiques.html">Statistiques</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="stats-hero">
+
+        <div class="container">
+
+            <h1>📊 Statistiques du projet</h1>
+
+            <p>
+                Suivi en temps réel de l’impact du reboisement à El Dawey.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- KPI CARDS -->
+    <section class="kpi">
+
+        <div class="container">
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <i class="fa-solid fa-seedling"></i>
+                    <h2 id="totalPlants">0</h2>
+                    <p>Plants financés</p>
+                </div>
+
+                <div class="kpi-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h2 id="totalContributors">0</h2>
+                    <p>Contributeurs</p>
+                </div>
+
+                <div class="kpi-card">
+                    <i class="fa-solid fa-tree"></i>
+                    <h2>4</h2>
+                    <p>Zones actives</p>
+                </div>
+
+                <div class="kpi-card">
+                    <i class="fa-solid fa-globe"></i>
+                    <h2>∞</h2>
+                    <p>Impact futur</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROGRESSION -->
+    <section class="progress">
+
+        <div class="container">
+
+            <h2>🌱 Progression du projet</h2>
+
+            <div class="progress-box">
+
+                <p>Objectif global : 600 arbres</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 60%;"></div>
+                </div>
+                <p id="progressText">0% réalisé</p>
+                <p>
+                    Arbres restants :
+                    <strong id="remainingTrees">0</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- statistiques chart -->
+    <section class="charts-section">
+
+        <div class="container">
+
+            <h2>📊 Visualisation du projet</h2>
+
+            <div class="charts-grid">
+
+                <div class="chart-card">
+                    <h3>Arbres par zone</h3>
+                    <canvas id="zoneChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Répartition des espèces</h3>
+                    <canvas id="speciesChart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- REPARTITION -->
+    <section class="distribution">
+
+        <div class="container">
+
+            <h2>📍 Répartition par zones</h2>
+
+            <div class="zone-stats">
+
+                <div class="zone">
+                    <h3>Zone A</h3>
+                    <p>150 arbres</p>
+                </div>
+
+                <div class="zone">
+                    <h3>Zone B</h3>
+                    <p>200 arbres</p>
+                </div>
+
+                <div class="zone">
+                    <h3>Zone C</h3>
+                    <p>120 arbres</p>
+                </div>
+
+                <div class="zone">
+                    <h3>Zone D</h3>
+                    <p>130 arbres</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- IMPACT -->
+    <section class="impact">
+
+        <div class="container">
+
+            <h2>🌍 Impact environnemental</h2>
+
+            <div class="impact-box">
+
+                <p>🌳 Réduction de la désertification</p>
+                <p>💧 Amélioration de la rétention d’eau</p>
+                <p>🍊 Production alimentaire locale</p>
+                <p>🌬️ Amélioration de la qualité de l’air</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+
+        <div class="container">
+
+            <h2>🌱 Continuez à soutenir le projet</h2>
+
+            <p>Chaque arbre planté change l’avenir d’El Dawey.</p>
+
+            <a href="contributeurs.html" class="btn">Participer</a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <h3>🌳 El Dawey Vert</h3>
+            <p>Projet de reboisement communautaire</p>
+            <p>© 2026 Tous droits réservés</p>
+        </div>
+    </footer>
+    <script src="js/chart.js"></script>
+    <script src="js/statistiques.js"></script>
+</body>
+
+</html>

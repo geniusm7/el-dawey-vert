@@ -1,0 +1,233 @@
+/* =========================
+   HERO
+========================= */
+
+.galerie-hero {
+    background: linear-gradient( rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("../images/galerie-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 160px 20px 120px;
+}
+
+.galerie-hero h1 {
+    color: white;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.galerie-hero p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.2rem;
+}
+
+
+/* =========================
+   FILTRES
+========================= */
+
+.filtres {
+    padding: 50px 0;
+    background: white;
+}
+
+.filtres-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filter-btn {
+    background: white;
+    border: 2px solid #2e7d32;
+    color: #2e7d32;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background: #2e7d32;
+    color: white;
+}
+
+.filter-btn.active {
+    background: #2e7d32;
+    color: white;
+}
+
+
+/* =========================
+   GALERIE
+========================= */
+
+.gallery-section {
+    background: #f8faf8;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-item img,
+.gallery-item video {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.gallery-content {
+    padding: 20px;
+}
+
+.gallery-content h3 {
+    margin-bottom: 10px;
+    color: #2e7d32;
+}
+
+.gallery-content p {
+    color: #555;
+    font-size: 15px;
+}
+
+
+/* =========================
+   BADGE
+========================= */
+
+.media-type {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+
+/* =========================
+   LIGHTBOX
+========================= */
+
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 15px;
+}
+
+#closeLightbox {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.cta h2 {
+    color: white;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta .btn {
+    font-size: 18px;
+    padding: 15px 35px;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+.gallery-item {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px) {
+    .galerie-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media(max-width:768px) {
+    .galerie-hero {
+        padding: 140px 20px 100px;
+    }
+    .galerie-hero h1 {
+        font-size: 2.4rem;
+    }
+    .gallery-item img,
+    .gallery-item video {
+        height: 220px;
+    }
+    .cta h2 {
+        font-size: 2rem;
+    }
+}
+
+@media(max-width:600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    #closeLightbox {
+        right: 20px;
+        font-size: 35px;
+    }
+}

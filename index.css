@@ -1,0 +1,335 @@
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient( rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../images/plantation.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons a {
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #2e7d32;
+    color: white;
+}
+
+.btn-secondary {
+    background: white;
+    color: #1b5e20;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ==========================
+   PRESENTATION
+========================== */
+
+.presentation {
+    padding: 120px 0;
+}
+
+.presentation-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.presentation img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.presentation-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.presentation-text p {
+    font-size: 18px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* ==========================
+   STATISTIQUES
+========================== */
+
+.stats {
+    background: #2e7d32;
+    color: white;
+    padding: 100px 0;
+}
+
+.stats h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+}
+
+.stats-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+}
+
+.stat-box h3 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.stat-box p {
+    font-size: 18px;
+}
+
+
+/* ==========================
+   OBJECTIFS
+========================== */
+
+.objectifs {
+    padding: 120px 0;
+}
+
+.objectifs h2 {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.objectif-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.objectif-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.objectif-card:hover {
+    transform: translateY(-8px);
+}
+
+.objectif-card i {
+    font-size: 50px;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+.objectif-card h3 {
+    margin-bottom: 15px;
+}
+
+.objectif-card p {
+    color: #555;
+}
+
+
+/* ==========================
+   ESPECES
+========================== */
+
+.especes {
+    background: #f1f8e9;
+    padding: 120px 0;
+}
+
+.especes h2 {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.especes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.espece {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.espece:hover {
+    transform: translateY(-8px);
+}
+
+.espece img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.espece-content {
+    padding: 25px;
+}
+
+.espece-content h3 {
+    margin-bottom: 10px;
+}
+
+.espece-content p {
+    color: #555;
+}
+
+
+/* ==========================
+   CTA
+========================== */
+
+.cta {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.cta h2 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.cta .btn {
+    font-size: 18px;
+    padding: 15px 35px;
+}
+
+
+/* ==========================
+   ANIMATION
+========================== */
+
+.hero-content,
+.presentation-content,
+.stat-box,
+.objectif-card,
+.espece {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 992px) {
+    .presentation-content {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width:768px) {
+    .hero {
+        background-attachment: scroll;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+    .cta h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width:600px) {
+    .hero {
+        min-height: auto;
+        padding: 180px 20px 120px;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+    .hero-buttons a {
+        width: 100%;
+    }
+}

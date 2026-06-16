@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carte - El Dawey Vert</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/carte.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">🌳 El Dawey Vert</div>
+
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projet.html">Projet</a></li>
+            <li><a href="contributeurs.html">Contributeurs</a></li>
+            <li><a href="carte.html">Carte</a></li>
+            <li><a href="statistiques.html">Statistiques</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO CARTE -->
+    <section class="carte-hero">
+
+        <div class="container">
+
+            <h1>🌍 Carte des plantations</h1>
+
+            <p>
+                Visualisation des zones de reboisement du projet El Dawey.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+
+        <div class="container">
+
+            <h2>📍 Localisation du projet</h2>
+
+            <p>
+                Le projet de reboisement est situé à El Dawey, région de Zinder (Niger). Plusieurs zones ont été définies pour la plantation des arbres.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CARTE (ZONE FUTURE INTERACTIVE) -->
+    <section class="map-section">
+
+        <div class="container">
+
+            <h2>🗺️ Zones de plantation</h2>
+
+            <!-- Placeholder carte -->
+            <div id="map">
+
+                <div class="map-box">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <p>Carte interactive à venir (Leaflet / Google Maps)</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ZONES -->
+    <section class="zones">
+
+        <div class="container">
+
+            <h2>🌱 Zones de reboisement</h2>
+
+            <div class="zones-grid">
+
+                <div class="zone-card">
+                    <h3>Zone A</h3>
+                    <p>150 arbres</p>
+                </div>
+
+                <div class="zone-card">
+                    <h3>Zone B</h3>
+                    <p>200 arbres</p>
+                </div>
+
+                <div class="zone-card">
+                    <h3>Zone C</h3>
+                    <p>120 arbres</p>
+                </div>
+
+                <div class="zone-card">
+                    <h3>Zone D</h3>
+                    <p>130 arbres</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INFOS GPS -->
+    <section class="gps">
+
+        <div class="container">
+
+            <h2>📡 Informations GPS</h2>
+
+            <div class="gps-box">
+
+                <p><strong>Pays :</strong> Niger</p>
+                <p><strong>Région :</strong> Zinder</p>
+                <p><strong>Zone :</strong> El Dawey</p>
+
+                <p><strong>Latitude :</strong> ~13.7° N</p>
+                <p><strong>Longitude :</strong> ~8.7° E</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OBJECTIF -->
+    <section class="cta">
+
+        <div class="container">
+
+            <h2>🌳 Ensemble pour un village vert</h2>
+
+            <p>
+                Chaque zone plantée rapproche El Dawey d’un avenir durable.
+            </p>
+
+            <a href="contributeurs.html" class="btn">Participer</a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <h3>🌳 El Dawey Vert</h3>
+            <p>Projet de reboisement communautaire</p>
+            <p>© 2026 Tous droits réservés</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="js/carte.js"></script>
+</body>
+
+</html>

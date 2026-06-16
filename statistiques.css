@@ -1,0 +1,301 @@
+/* =========================
+   HERO
+========================= */
+
+.stats-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("../images/statistiques.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 160px 20px 120px;
+}
+
+.stats-hero h1 {
+    font-size: 3.5rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.stats-hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =========================
+   KPI
+========================= */
+
+.kpi {
+    background: #f8faf8;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.kpi-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.kpi-card:hover {
+    transform: translateY(-8px);
+}
+
+.kpi-card i {
+    font-size: 3rem;
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.kpi-card h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.kpi-card p {
+    color: #555;
+}
+
+
+/* =========================
+   PROGRESSION
+========================= */
+
+.progress {
+    background: white;
+}
+
+.progress h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.progress-box {
+    max-width: 900px;
+    margin: auto;
+    background: #f8faf8;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.progress-box p {
+    text-align: center;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 30px;
+    background: #dfe6df;
+    border-radius: 50px;
+    overflow: hidden;
+    margin: 25px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient( 90deg, #2e7d32, #4caf50);
+    border-radius: 50px;
+}
+
+
+/* =========================
+   REPARTITION
+========================= */
+
+.distribution {
+    background: #f1f8e9;
+}
+
+.distribution h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.zone-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.zone {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.zone:hover {
+    transform: translateY(-8px);
+}
+
+.zone h3 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.zone p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   IMPACT
+========================= */
+
+.impact {
+    background: white;
+}
+
+.impact h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.impact-box {
+    max-width: 900px;
+    margin: auto;
+    background: #2e7d32;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.impact-box p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.cta h2 {
+    color: white;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta .btn {
+    font-size: 18px;
+    padding: 15px 35px;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+.kpi-card,
+.zone,
+.progress-box,
+.impact-box {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+    .stats-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-hero {
+        padding: 140px 20px 100px;
+    }
+    .stats-hero h1 {
+        font-size: 2.4rem;
+    }
+    .progress-box,
+    .impact-box {
+        padding: 25px;
+    }
+    .cta h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .kpi-card {
+        padding: 25px;
+    }
+    .zone {
+        padding: 25px;
+    }
+}/* =========================
+   CHARTS
+========================= */
+
+.charts-section {
+    background: #f8faf8;
+}
+
+.charts-section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+}
+
+.chart-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.chart-card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    height: 350px !important;
+}
+
+@media(max-width:768px){
+
+    .charts-grid{
+        grid-template-columns: 1fr;
+    }
+
+}
